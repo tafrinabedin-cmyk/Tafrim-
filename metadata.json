@@ -1,0 +1,6 @@
+{
+  "name": "RGT Store",
+  "description": "RGT Store — Discover games, creator apps, release calendars, and voice-powered AI store recommendations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
